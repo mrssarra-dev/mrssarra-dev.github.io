@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гайд: Система быстрого дизайна</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0b0b1a;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+      padding: 20px;
+      color: #e0e0f0;
+    }
+
+    .guide-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Карточка раздела */
+    .section {
+      background: rgba(18, 18, 42, 0.8);
+      backdrop-filter: blur(2px);
+      border-radius: 32px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      border: 1px solid rgba(255, 45, 117, 0.3);
+      box-shadow: 0 15px 35px -15px rgba(0, 0, 0, 0.5);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 45, 117, 0.2);
+      color: #ff2d75;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 40px;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    h1 {
+      font-size: 42px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #fff, #00f0ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff;
+      margin: 24px 0 16px 0;
+      border-left: 4px solid #ff2d75;
+      padding-left: 16px;
+    }
+
+    h3 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #ffcc00;
+      margin: 20px 0 10px 0;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+      color: #ccccee;
+      margin-bottom: 16px;
+    }
+
+    .code-block {
+      background: #01010c;
+      border-radius: 20px;
+      padding: 20px;
+      margin: 20px 0;
+      border: 1px solid #333355;
+      overflow-x: auto;
+      font-family: 'Courier New', monospace;
+      font-size: 13px;
+      color: #00f0ff;
+    }
+
+    .step {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 24px;
+      align-items: flex-start;
+    }
+
+    .step-number {
+      background: #ff2d75;
+      color: white;
+      font-weight: 800;
+      width: 32px;
+      height: 32px;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .button-glow {
+      background: linear-gradient(95deg, #ff2d75, #ff6600);
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 60px;
+      font-weight: 700;
+      color: white;
+      text-decoration: none;
+      margin-top: 12px;
+      box-shadow: 0 0 15px rgba(255, 45, 117, 0.5);
+    }
+
+    hr {
+      border-color: #333366;
+      margin: 16px 0;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 13px;
+      color: #666699;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="guide-container">
+
+    <!-- Обложка -->
+    <div class="section" style="text-align: center;">
+      <div class="badge">БЕСПЛАТНЫЙ ГАЙД</div>
+      <h1>10 шаблонов постов за 10 минут</h1>
+      <p style="font-size: 18px;">Система быстрого дизайна: как делать крутые карусели без Canva и дизайнера</p>
+      <div style="height: 8px;"></div>
+      <div class="button-glow" style="display: inline-block;">→ Автор: [Твоё имя] ←</div>
+      <p style="margin-top: 24px;">✨ Этот гайд свёрстан в HTML-коде — прямо как твои будущие посты ✨</p>
+    </div>
+
+    <!-- 1. Введение -->
+    <div class="section">
+      <div class="badge">📖 ПОЧЕМУ ЭТО РАБОТАЕТ</div>
+      <p><strong>Canva устарела?</strong> Нет, но у неё есть минусы: шаблоны узнаваемы, подписка дорогая, а уникального дизайна почти нет.</p>
+      <p>Альтернатива — <strong>HTML-код</strong>. Ты пишешь промпт, нейросеть (DeepSeek) выдаёт код, ты открываешь его в браузере → скриншот → пост в Instagram.</p>
+      <p>✅ Уникально ✅ Быстро ✅ Бесплатно (кроме твоего времени)</p>
+    </div>
+
+    <!-- 2. Инструменты -->
+    <div class="section">
+      <div class="badge">🛠️ ЧТО НУЖНО</div>
+      <div class="step">
+        <div class="step-number">1</div>
+        <div><strong>DeepSeek (или Claude)</strong> — пишет код по твоему запросу. <span style="color:#00f0ff;">(бесплатно)</span></div>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div><strong>Любой HTML Viewer</strong> — TrebEdit, Luminarr, или просто браузер. <span style="color:#00f0ff;">(бесплатно)</span></div>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div><strong>Хостинг для фото</strong> — PostImages.org (прямая ссылка). <span style="color:#00f0ff;">(бесплатно)</span></div>
+      </div>
+      <p>Всё. Никаких подписок.</p>
+    </div>
+
+    <!-- 3. 5 готовых кодов (показываем 2 примера, остальное в платном наборе) -->
+    <div class="section">
+      <div class="badge">🎁 5 ГОТОВЫХ КОДОВ</div>
+      <p>Скопируй любой, открой в HTML Viewer → готовый дизайн.</p>
+
+      <h3>🌸 Пастельный (для бьюти, лайфстайл)</h3>
+      <div class="code-block">
+        &lt;div style="background: #fef9f0; padding: 30px; border-radius: 48px; font-family: system-ui;"&gt;<br>
+        &nbsp;&nbsp;&lt;h2 style="color: #b86040;"&gt;Заголовок&lt;/h2&gt;<br>
+        &nbsp;&nbsp;&lt;p&gt;Твой текст. Уютно и мягко.&lt;/p&gt;<br>
+        &lt;/div&gt;
+      </div>
+
+      <h3>🌙 Неоновый (для дерзкого блога)</h3>
+      <div class="code-block">
+        &lt;div style="background: #0b0b1a; padding: 30px; border-radius: 48px; color: #00f0ff; font-family: monospace;"&gt;<br>
+        &nbsp;&nbsp;&lt;h2 style="color: #ff2d75;"&gt;ЗАГОЛОВОК&lt;/h2&gt;<br>
+        &nbsp;&nbsp;&lt;p&gt;Текст с неоновой атмосферой.&lt;/p&gt;<br>
+        &lt;/div&gt;
+      </div>
+
+      <p><em>➕ ещё 3 стиля (минимализм, люкс, дерзкий) — в платной версии гайда.</em></p>
+    </div>
+
+    <!-- 4. Как пользоваться -->
+    <div class="section">
+      <div class="badge">📲 ИНСТРУКЦИЯ: ОТ КОДА ДО ПОСТА</div>
+      <div class="step">
+        <div class="step-number">1</div>
+        <div>Скопируй любой код из этого гайда (или попроси DeepSeek написать свой).</div>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div>Открой HTML Viewer → вставь код → нажми Run.</div>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div>Сделай скриншот готового слайда.</div>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <div>Загрузи в Instagram как карусель (или отдельный пост).</div>
+      </div>
+      <p>🔥 Чтобы пост попал в Reels — добавь трендовую музыку при публикации.</p>
+    </div>
+
+    <!-- 5. Как менять текст и цвета -->
+    <div class="section">
+      <div class="badge">🎨 КАСТОМИЗАЦИЯ БЕЗ НАВЫКОВ</div>
+      <p>В коде всё просто:</p>
+      <p>🔹 <strong>Цвета</strong> — замени <span style="background:#333; padding:2px 8px; border-radius:12px;">#ff2d75</span> на любой другой код (например, <span style="background:#333; padding:2px 8px; border-radius:12px;">#00f0ff</span>). <br>
+        🔹 <strong>Текст</strong> — просто пиши русские фразы вместо моих примеров.<br>
+        🔹 <strong>Картинки</strong> — вставь ссылку через <span style="background:#333; padding:2px 8px; border-radius:12px;">&lt;img src="ТВОЯ_ССЫЛКА"&gt;</span></p>
+      <p>Гайд по хостингу фото (PostImages.org) — внутри платного набора.</p>
+    </div>
+
+    <!-- 6. Продающий блок -->
+    <div class="section" style="border-color: #ffcc00; text-align: center;">
+      <div class="badge">🚀 ХОЧЕШЬ БОЛЬШЕ?</div>
+      <h2 style="border-left: none; font-size: 28px;">В платной версии «50 кодов + видеоуроки»</h2>
+      <p>✨ 50 готовых HTML-кодов под 10 ниш (красота, эксперты, e-commerce, инфобизнес)<br>
+        ✨ Видеоурок: как создавать свои дизайны с нуля<br>
+        ✨ Библиотека цветовых схем (неон, люкс, минимализм)<br>
+        ✨ Чек-лист «Виральная карусель»<br>
+        ✨ Доступ в Telegram-канал с обновлениями</p>
+      <div class="button-glow" style="display: inline-block; margin-top: 16px;">👉 Хочу полный набор 👈</div>
+      <p style="margin-top: 16px; font-size: 14px;">Цена: 1490 ₽ (доступ навсегда)</p>
+    </div>
+
+    <div class="footer">
+      Система быстрого дизайна — твои мысли, быстрая упаковка. <br>
+      Сделано с 🔥 в HTML.
+    </div>
+
+  </div>
+</body>
+
+</html>
+    
+  </body>
+  
+</html>
